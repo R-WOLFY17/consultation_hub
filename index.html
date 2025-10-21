@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultation Made Easy</title>
+    <link rel="stylesheet" href="web.css">
+    <!-- Add Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo Section -->
+            <div class="nav-logo">
+                <img src="logo.jpeg" alt="Company Logo" class="logo-img">
+            </div>
+            
+           
+            
+            <!-- Login & Signup Buttons - Updated for combined auth page -->
+            <div class="nav-auth">
+                <button class="btn-login">
+                    <i class="fas fa-sign-in-alt"></i>
+                    <a href="login.html">Login / Sign Up</a>
+                </button>
+                <!-- Removed separate signup button since we have combined page -->
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <div class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="content-container">
+            <!-- Left Content Section -->
+            <div class="content-left">
+                <div class="content-text">
+                    <!-- Main Header -->
+                    <h1 class="main-header">
+                        <span class="header-line">CONSULTATION</span>
+                        <span class="header-line highlighted">MADE EASY</span>
+                    </h1>
+                    
+                    <!-- Paragraph Content -->
+                    <p class="main-paragraph">
+                        Transform your academic performance and problem solving skills with expert consultation services that deliver real results. 
+                        Our platform connects students with their respective Lecturers and professors who understand your 
+                        unique challenges and provide tailored solutions to drive you to success.
+                    </p>
+                    
+                    <div class="additional-content">
+                        <p class="sub-paragraph">
+                            Whether you're looking for study materials, student-lecturer interaction or
+                            overcoming specific academic challenges, our consultation services provide the 
+                            expertise and strategic guidance you need to achieve your goals.
+                        </p>
+                    </div>
+                    
+                    <!-- Features List -->
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Expert Consultation</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Real-time Messaging</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Resource Sharing</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Easy Scheduling</span>
+                        </div>
+                    </div>
+
+                    <!-- Quick Action Buttons -->
+                    <div class="action-buttons">
+                        <button class="action-btn primary" onclick="location.href='login.html'">
+                            <i class="fas fa-rocket"></i>
+                            Get Started Now
+                        </button>
+                        
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Right Content Section with Sliding Images -->
+            <div class="content-right">
+                <div class="image-slider">
+                    <div class="slider-container">
+                        <div class="slide active">
+                            <img src="individual.avif" alt="Individual Consultation" class="slide-image">
+                            <div class="slide-overlay">
+                                <h3>Individual Appointments</h3>
+                                <p>Personalized one-on-one consultations with expert lecturers</p>
+                            </div>
+                        </div>
+                        
+                        <div class="slide">
+                            <img src="group.avif" alt="Group Consultation" class="slide-image">
+                            <div class="slide-overlay">
+                                <h3>Group Consultations</h3>
+                                <p>Collaborative learning sessions with peers and lecturers</p>
+                            </div>
+                        </div>
+                        
+                        <div class="slide">
+                            <img src="practicle.avif" alt="Practical Sessions" class="slide-image">
+                            <div class="slide-overlay">
+                                <h3>Practical Hands-on Skills</h3>
+                                <p>Master practical skills through guided sessions</p>
+                            </div>
+                        </div>
+                        
+                        <div class="slide">
+                            <img src="digital.avif" alt="Digital Platform" class="slide-image">
+                            <div class="slide-overlay">
+                                <h3>Digital Innovation</h3>
+                                <p>Seamless online consultations and resource sharing</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slider Navigation -->
+                    <div class="slider-nav">
+                        <button class="nav-btn prev-btn">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="nav-btn next-btn">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                    
+                    <!-- Slide Indicators -->
+                    <div class="slide-indicators">
+                        <span class="indicator active" data-slide="0"></span>
+                        <span class="indicator" data-slide="1"></span>
+                        <span class="indicator" data-slide="2"></span>
+                        <span class="indicator" data-slide="3"></span>
+                    </div>
+                </div>
+                
+                <!-- Floating Stats Cards -->
+                <div class="stats-cards">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Happy Students</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                        </div>
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Expert Lecturers</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="stat-number">98%</div>
+                        <div class="stat-label">Success Rate</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Background Elements -->
+    <div class="bg-elements">
+        <div class="bg-circle circle-1"></div>
+        <div class="bg-circle circle-2"></div>
+        <div class="bg-circle circle-3"></div>
+    </div>
+
+    <script>
+        // Image Slider Functionality
+        class ImageSlider {
+            constructor() {
+                this.currentSlide = 0;
+                this.slides = document.querySelectorAll('.slide');
+                this.indicators = document.querySelectorAll('.indicator');
+                this.totalSlides = this.slides.length;
+                
+                this.init();
+            }
+            
+            init() {
+                // Auto-play slider
+                this.startAutoPlay();
+                
+                // Add event listeners for navigation buttons
+                const nextBtn = document.querySelector('.next-btn');
+                const prevBtn = document.querySelector('.prev-btn');
+                
+                if (nextBtn) {
+                    nextBtn.addEventListener('click', () => this.nextSlide());
+                }
+                if (prevBtn) {
+                    prevBtn.addEventListener('click', () => this.prevSlide());
+                }
+                
+                // Indicator click events
+                this.indicators.forEach((indicator, index) => {
+                    indicator.addEventListener('click', () => this.goToSlide(index));
+                });
+                
+                // Pause on hover
+                const slider = document.querySelector('.image-slider');
+                if (slider) {
+                    slider.addEventListener('mouseenter', () => this.stopAutoPlay());
+                    slider.addEventListener('mouseleave', () => this.startAutoPlay());
+                }
+            }
+            
+            nextSlide() {
+                this.currentSlide = (this.currentSlide + 1) % this.totalSlides;
+                this.updateSlider();
+            }
+            
+            prevSlide() {
+                this.currentSlide = (this.currentSlide - 1 + this.totalSlides) % this.totalSlides;
+                this.updateSlider();
+            }
+            
+            goToSlide(index) {
+                this.currentSlide = index;
+                this.updateSlider();
+            }
+            
+            updateSlider() {
+                // Update slides
+                this.slides.forEach((slide, index) => {
+                    slide.classList.remove('active', 'slide-in');
+                    if (index === this.currentSlide) {
+                        slide.classList.add('active');
+                        // Add animation class after a small delay
+                        setTimeout(() => {
+                            slide.classList.add('slide-in');
+                        }, 50);
+                    }
+                });
+                
+                // Update indicators
+                this.indicators.forEach((indicator, index) => {
+                    indicator.classList.remove('active');
+                    if (index === this.currentSlide) {
+                        indicator.classList.add('active');
+                    }
+                });
+            }
+            
+            startAutoPlay() {
+                this.stopAutoPlay(); // Clear any existing interval
+                this.autoPlayInterval = setInterval(() => {
+                    this.nextSlide();
+                }, 4000); // Change slide every 4 seconds
+            }
+            
+            stopAutoPlay() {
+                if (this.autoPlayInterval) {
+                    clearInterval(this.autoPlayInterval);
+                }
+            }
+        }
+        
+        // Mobile menu functionality
+        document.querySelector('.mobile-menu-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-menu').classList.toggle('active');
+            document.querySelector('.nav-auth').classList.toggle('active');
+        });
+        
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                const targetSection = document.getElementById(targetId);
+                if (targetSection) {
+                    targetSection.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+        
+        // Initialize slider when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            new ImageSlider();
+            
+            // Add entrance animations
+            setTimeout(() => {
+                const mainHeader = document.querySelector('.main-header');
+                const mainParagraph = document.querySelector('.main-paragraph');
+                
+                if (mainHeader) mainHeader.classList.add('animate-in');
+                if (mainParagraph) mainParagraph.classList.add('animate-in');
+            }, 300);
+            
+            // Add scroll animations for stats cards
+            const observerOptions = {
+                threshold: 0.5,
+                rootMargin: '0px 0px -100px 0px'
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-in');
+                    }
+                });
+            }, observerOptions);
+            
+            // Observe stats cards for animation
+            document.querySelectorAll('.stat-card').forEach(card => {
+                observer.observe(card);
+            });
+        });
+
+        // Demo account quick access
+        function quickDemoAccess(role) {
+            const email = role === 'student' ? 'student@university.edu' : 'lecturer@university.edu';
+            const password = 'password123';
+            
+            // Store demo credentials for quick login
+            localStorage.setItem('demo_email', email);
+            localStorage.setItem('demo_password', password);
+            localStorage.setItem('demo_role', role);
+            
+            // Redirect to login page
+            window.location.href = 'login.html';
+        }
+    </script>
+</body>
+</html>
